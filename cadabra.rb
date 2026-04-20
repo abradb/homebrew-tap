@@ -5,21 +5,21 @@
 class Cadabra < Formula
   desc "Declarative database schema management."
   homepage "https://github.com/abradb/cadabra"
-  version "0.1.0"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/abradb/cadabra/releases/download/v0.1.0/cadabra_0.1.0_darwin_amd64.tar.gz"
-      sha256 "84b6d0becaa1b130881fe89f6785bb0d8e9c14666cad9cccb6423b048cd9457b"
+      url "https://github.com/abradb/cadabra/releases/download/v0.1.2/cadabra_0.1.2_darwin_amd64.tar.gz"
+      sha256 "e345122985f90f1f44f17acaead05966cd7a99575f15ff75ffe1a93d8efe42cd"
 
       define_method(:install) do
         bin.install "cadabra"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/abradb/cadabra/releases/download/v0.1.0/cadabra_0.1.0_darwin_arm64.tar.gz"
-      sha256 "db11f42b9db82c3539b9619ca0a16c05dabe94705f234640d33a111466602042"
+      url "https://github.com/abradb/cadabra/releases/download/v0.1.2/cadabra_0.1.2_darwin_arm64.tar.gz"
+      sha256 "51a1c14226b6e5d59249ffba554606f19514e769b23d49c1a8daa9d6bfa811de"
 
       define_method(:install) do
         bin.install "cadabra"
@@ -29,15 +29,15 @@ class Cadabra < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abradb/cadabra/releases/download/v0.1.0/cadabra_0.1.0_linux_amd64.tar.gz"
-      sha256 "93791b1fcf4ddbd45f80134ffcda8199baaff966a5ed6178ad579acf2a4599f5"
+      url "https://github.com/abradb/cadabra/releases/download/v0.1.2/cadabra_0.1.2_linux_amd64.tar.gz"
+      sha256 "ab7dedb66f2def36205e7480690b34c8e0e93ab4099771e32203ea7d5da72c89"
       define_method(:install) do
         bin.install "cadabra"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/abradb/cadabra/releases/download/v0.1.0/cadabra_0.1.0_linux_arm64.tar.gz"
-      sha256 "ba798a3e0d899c454083dbae36b1b0d2811934a83fadd46bbcce408a7b2dd194"
+      url "https://github.com/abradb/cadabra/releases/download/v0.1.2/cadabra_0.1.2_linux_arm64.tar.gz"
+      sha256 "14b6a321751ad339c16d43259ee226ea890797802afa43ed3bf53fe66aff467a"
       define_method(:install) do
         bin.install "cadabra"
       end
